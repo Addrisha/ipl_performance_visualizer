@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IPL Performance Visualizer</title>
+    <style>
+        body { font-family: Arial; background: #f2f2f2; padding: 30px; }
+        h1, h2 { text-align: center; }
+        .plot { margin: 40px auto; text-align: center; }
+        img { max-width: 90%; border-radius: 10px; border: 2px solid #ccc; }
+    </style>
+</head>
+<body>
+    <h1>IPL Performance Visualizer</h1>
+
+    <div class="plot">
+        <h2>Top Run Scorers</h2>
+        <img src="{{ url_for('visuals', filename='top_batsmen.png') }}">
+    </div>
+
+    <div class="plot">
+        
+        <h2>Top Economy Bowlers</h2>
+        <img src="{{ url_for('visuals', filename='top_economy_bowlers.png') }}">
+    </div>
+
+    <div class="plot">
+        <h2>Season-wise Run Trend</h2>
+        <img src="{{ url_for('visuals', filename='season_run_trend.png') }}">
+    </div>
+
+    <div class="plot">
+        <h2>Dismissal Types</h2>
+        <img src="{{ url_for('visuals', filename='dismissal_types_pie.png') }}">
+    </div>
+</body>
+</html>
